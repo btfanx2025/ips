@@ -1,4 +1,3 @@
-IP:端口,ASN,组织,TCP延迟_ms,TLS延迟_ms,握手耗时_ms
 162.159.193.216:443,AS13335,Cloudflare  Inc.,159.3ms,168.5ms,328ms
 162.159.192.193:443,AS13335,Cloudflare  Inc.,208.7ms,173.4ms,382ms
 162.159.193.26:443,AS13335,Cloudflare  Inc.,160.0ms,227.2ms,387ms
